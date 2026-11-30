@@ -1,8 +1,8 @@
 # <img src="docs/icon-64.png" alt="" width="48" align="center"> WavMasta
 
 [![License](https://img.shields.io/badge/license-WavMasta_License-blue?style=flat-square)](LICENSE)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2411.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)
-[![itch.io](https://img.shields.io/badge/itch.io-%2411.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/wavmasta)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2413.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)
+[![itch.io](https://img.shields.io/badge/itch.io-%2413.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/wavmasta)
 [![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.itch.io/wavmasta)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=flat-square)
 
@@ -13,9 +13,9 @@
   <a href="https://apps.microsoft.com/detail/9NBM4FQGLK8V"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$11.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac or Linux? Get it on [itch.io](https://skynrlabs.itch.io/wavmasta) (Windows, Mac and Linux), also $11.99.
+$13.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it on [itch.io](https://skynrlabs.itch.io/wavmasta) for the same $13.99 (Windows, Mac and Linux).
 
-🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/wavmasta) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, cleanup, tone, loudness and Before/After all work in full. Saved masters have a soft chime every 30 seconds, it masters up to 3 songs at a time, and reference matching, album mode and the command line are in the full version.
+🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/wavmasta) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
 
 ![WavMasta screenshot](docs/screenshot.png)
 
@@ -39,7 +39,7 @@ WavMasta does the standard mastering steps in one window, tells you in plain Eng
 
 ## ✨ Features
 
-- 🔍 **Check this song**: measures loudness and true peak, and finds hiss, hum, whine, harsh highs, sharp "s" sounds, wide bass, parts that cancel in mono and clipping, with a suggested fix for each
+- 🔍 **Check this song**: measures loudness and true peak, and finds hiss, hum, whine, harsh highs, sharp "s" sounds, wide bass, parts that cancel in mono and clipping, with a suggested fix for each. It knows hi-hats from hiss and a held pad from a whine, so it only suggests fixes your song needs
 - 🧹 **Noise reduction**: a gentle de-hisser that works where hiss lives (above 1 kHz) and never touches the bass or the body of the mix
 - 🔌 **Hum and whine removal**: finds tones that sit there the whole song (50/60 Hz hum, a whine, ringing) and notches them out with very narrow filters, while the notes in your music are left alone
 - ✨ **Tame harsh highs**: softens fizzy, brittle top end, common in AI-generated songs; **Check** works out how many dB your song needs
@@ -49,17 +49,19 @@ WavMasta does the standard mastering steps in one window, tells you in plain Eng
 - 🎚️ **Tone presets**: Neutral, Country, Roots rock, Pop, Warm, Bright, all gentle (within 2 dB)
 - 🎯 **Match a reference**: pick a released song you love and WavMasta matches its tonal balance, density, stereo width and loudness, as closely as you choose, and History shows exactly what it changed
 - 🧲 **Glue and width**: bus compression to hold the mix together (Smooth, Punchy, or Three-band so a loud kick doesn't duck the vocal), and stereo width that keeps bass and kick centred
-- 📏 **Loudness targets**: Streaming (-14 LUFS), Apple Music (-16), Loud (-11), Very loud (-9), with a look-ahead true-peak limiter that never clips
+- 📏 **Loudness targets**: Streaming (-14 LUFS), Apple Music (-16), YouTube (-14), Podcast (-16), Loud (-11), Very loud (-9), with a look-ahead true-peak limiter that never clips
 - 🔊 **Soft clip**: on loud masters, the sharpest peaks are rounded off smoothly before the limiter, so the mix doesn't pump and still lands on target (Auto, Always or Off in Settings)
-- ▶️ **Fair before/after**: hear the loudest 20 seconds of the original and the master at the same loudness, right from the sound card, after every change
+- ▶️ **Fair before/after**: hear the loudest 20 seconds, or tick **Whole song**, of the original and the master at the same loudness. Switch between them mid-song and the music carries on from the same spot; change a setting while it plays and you hear the new master from the same spot too
+- 🔁 **Loop A–B**: drag the A and B markers on the waveform to loop the part you're working on
 - 〰️ **Waveform before and after**: the master drawn over the original, with the ceiling and the stretch you heard, so you can see what changed
-- 💾 **Formats**: WAV 24-bit (for distributors), WAV 16-bit with dither (CD), FLAC, MP3 320
+- 💾 **Formats**: WAV 24-bit (for distributors), WAV 16-bit with dither (CD), FLAC, MP3 320, and AAC or Apple Lossless (.m4a) when ffmpeg is installed. Save at 44.1 or 48 kHz (still exactly on your loudness target), and the song's title, artist and cover art come along
+- 🎛️ **Your own sounds**: save a song's settings under a name ("My vocal sound") and use them on any song; **Suno song** is a ready-made one-click sound with the cleanup AI-generated songs usually need
 - 📦 **Batch and albums**: drop a whole folder; **Apply to all songs** copies one sound to the rest
 - 💿 **Album mode**: listens to the whole set, matches the songs' tone to the album's average and masters them all to the same loudness, so the record plays as one
-- 📋 **A report for every master**: History shows each song's clipping, true peak, loudness, punch, what cleanup removed (hiss, hum and whine, harsh highs, sharp "s" sounds), what was trimmed and how it ends
+- 📋 **A report for every master**: History shows each song's clipping, true peak, loudness, punch, loudness range, stereo correlation (mono-safe or not), what cleanup removed (hiss, hum and whine, harsh highs, sharp "s" sounds), what was trimmed and how it ends
 - ✅ **Always know where you stand**: each song shows when it's saved, and says *changed · master again* if you tweak it afterwards
-- 🧭 **Clean navigation**: sidebar pages and keyboard shortcuts
-- 💻 **GUI and command line**: point and click, or script it
+- 🗂️ **Projects**: save the whole session (songs, sounds, loop markers) as a `.wavmasta` project and pick it up later
+- 🧭 **Everything on one page**: History, Settings and Help open as panels beside it, with keyboard shortcuts
 
 ---
 
@@ -67,15 +69,15 @@ WavMasta does the standard mastering steps in one window, tells you in plain Eng
 
 ### Windows: Microsoft Store (recommended)
 
-1. Open **[WavMasta on the Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V)** and buy it ($11.99 USD, or the local price where you are), or choose **Free trial** to try the demo first. Buying later unlocks it after a restart, with no reinstall.
+1. Open **[WavMasta on the Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V)** and buy it ($13.99 USD, or the local price where you are).
 2. Open **WavMasta** from the Start menu.
 
 The Store version is signed by Microsoft, so there's no security warning, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → WavMasta → Uninstall**.
 
 ### Windows: installer from itch.io
 
-1. Download **`WavMasta-Setup-x.y.z.exe`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($11.99 USD; the free **WavMasta Demo** download is there too).
-2. Run it and click through the installer. No Python or admin rights needed.
+1. Download **`WavMasta-Setup-x.y.z.exe`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($13.99 USD).
+2. Run it and click through the installer. No admin rights needed.
 3. Open **WavMasta** from the Start menu (or the desktop shortcut, if you ticked it).
 
 > Windows may show **"Windows protected your PC"** because this installer isn't code-signed. Click **More info → Run anyway**, or get the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V).
@@ -84,19 +86,15 @@ To update, run the newer installer. To remove, use **Settings → Apps → WavMa
 
 ### Mac: app from itch.io
 
-1. Download the Mac zip from [itch.io](https://skynrlabs.itch.io/wavmasta) ($11.99 USD; the free **WavMasta Demo** download is there too). Pick **Apple Silicon** if **Apple menu → About This Mac** says Apple M1 or newer, or **Intel** if it says Intel.
-2. Open the zip and drag **WavMasta** into your **Applications** folder. No Python needed.
+1. Download the Mac disk image (`.dmg`) from [itch.io](https://skynrlabs.itch.io/wavmasta). One download works on both Apple Silicon and Intel Macs.
+2. Open it and drag **WavMasta** into your **Applications** folder.
 3. Open **WavMasta** from Applications.
 
-The Mac app is signed and notarized by Apple, so it opens without a security warning. It needs macOS 14 (Sonoma) or newer. To update, replace the old WavMasta in Applications with the new one; your settings are kept.
+The Mac app is signed and notarized by Apple, so it opens without a security warning. It needs macOS 11 (Big Sur) or newer. To update, replace the old WavMasta in Applications with the new one; your settings are kept.
 
-### Linux: app from itch.io
+### Linux
 
-1. Download **`WavMasta-x.y.z-linux-x86_64.tar.gz`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($11.99 USD; the free **WavMasta Demo** download is there too).
-2. Unpack it and run **`./install.sh`** inside the folder. No sudo or Python needed: it installs into your home folder and adds **WavMasta** to your app menu, plus a `wavmasta` command.
-3. Open **WavMasta** from your app menu, or run `wavmasta`.
-
-Works on most 64-bit desktop distributions from 2022 onwards (Ubuntu 22.04, Debian 12, Fedora 36, Mint 21 and newer). To update, unpack the new version and run `./install.sh` again; your settings are kept. To remove it, run `~/.local/share/wavmasta/install.sh --uninstall`.
+Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/wavmasta). Install the `.deb` with your software installer or `sudo apt install ./WavMasta_*.deb`; or make the AppImage executable (`chmod +x WavMasta*.AppImage`) and run it.
 
 ---
 
@@ -107,12 +105,36 @@ Everything happens on the **Master** page, top to bottom:
 1. **Drop your songs** (or a whole folder) onto the window, or click **Add songs...** (WAV, FLAC, MP3, AIFF or OGG). Use your final mix, ideally peaking around -3 to -6 dB with no limiter on the master bus.
 2. **Click a song**, then **Check this song**. WavMasta lists what it found; **Use suggestions** sets the cleanup for you.
 3. Pick a **Tone** and **Loudness** (or choose a **Reference** song to match, and how closely with **Match**), how much **Glue** and its style (**Smooth**, **Punchy** or **Three-band**), and a **Fade-out** if the song stops suddenly. **Apply to all songs** copies the sound to the rest; tick **Album mode** to also match their tone and loudness as a set.
-4. Press **After** to hear the master and **Before** to hear the original, both from the loudest part of the song at the same loudness. They're under **Hear** at the bottom of the sound card, right below the settings, so you can tweak, listen and tweak again; the song you're hearing says *▶ playing after* in the list. Change a setting and the card tells you to press **After** again. The button turns into **Stop** while it plays, and the sound settings lock until you stop, so what you hear always matches what they show. The **Waveform** card draws the master over the original.
+4. Press **After** to hear the master and **Before** to hear the original, both from the loudest part of the song at the same loudness. The song you're hearing says *▶ playing after* in the list, and the button turns into **Stop** while it plays. Change a setting while it plays and WavMasta masters again in the background and carries on from the same spot with the new sound; the waveform card shows *Updating…*, then *Updated*. The waveform draws the master over the original. While a song plays, the songs list stays put so the settings on screen always match what you hear; press **Stop** to pick another song.
 5. Click **Master** (it says how many songs). Each row shows when its file is saved, and says **changed · master again** if you change a setting afterwards.
+
+### Playback and projects
+
+On wider windows, Songs and mastering settings sit side by side. Narrower windows stack them.
+
+Click the waveform to seek, or drag **A** and **B** to set the range for **Loop A–B** (the playhead stays inside the loop).
+Switch **Before** and **After** during playback to compare the same position with a short crossfade.
+**Gain match**, **Mono** and **Volume** affect monitoring. Pick the output next to the volume slider.
+
+Use **Project** to create, open or save a `.wavmasta` session. Projects store per-song sound settings, references,
+album mode, loop markers, monitoring controls and export preferences. Audio stays in separate files. Move the
+project with its audio to preserve relative links, or choose **Project → Relink Missing Audio** to point to
+moved sources and references. **Open Recent** lists recently used projects. **Ctrl+O** continues to add audio.
+
+### Prepare a release
+
+Choose **Prepare Release** beside **Master** to export one package containing the selected formats and extras.
+Each song gets its own folder with its masters, optional JPEG or PNG cover, metadata JSON and mastering report.
+Metadata uses the source tags and accepts overrides in the export dialog. Promotional WAVs use the loudest
+available 15, 30, 45 or 60 seconds of the master. MP3 delivery uses 44.1 kHz when the chosen rate cannot
+encode at 320 kbps. A new numbered package folder keeps earlier exports intact. The demo's song limit and
+audible watermark apply to release audio, including the excerpts.
 
 **History** lists everything Check, Before/After and Master did. Under each mastered song is a short report: clipping, true peak, loudness, punch, whether the peaks were soft-clipped, what cleanup removed, trimming, the ending, the bass, and the tone and glue used. A song matched to a reference shows what the match changed: the EQ moves, the glue and width it chose, and how much the level moves compared with the reference. An album master adds how closely the songs' loudness now matches. Double-click a saved song to open its folder.
 
-**Settings** holds where masters are saved (next to each song by default), the file format, the peak ceiling and soft clip, whether the folder opens when mastering finishes, and **Reset everything to defaults**.
+Click the save destination in the bottom bar to choose a folder for **Master**. Select **Use song folders** to save next to each source again. **Prepare Release** lets you choose a destination for each package.
+
+**Settings** holds the master format, sample rate, peak ceiling, soft clipping and other export defaults.
 
 ### The chain
 
@@ -138,52 +160,15 @@ Everything happens on the **Master** page, top to bottom:
 |---|---|
 | `Ctrl+O` | Add songs |
 | `Ctrl+I` | Check the selected song |
-| `Ctrl+B` | Hear before |
-| `Ctrl+P` | Hear after |
-| `Esc` | Stop playback |
+| `Space` | Play, or switch between Before and After |
+| `Ctrl+B` / `Ctrl+P` | Hear before / after |
+| `↑` `↓` | Pick a song |
+| `Esc` | Close the open panel, or stop playback |
 | `Ctrl+Enter` | Master |
-| `Ctrl+1` to `Ctrl+4` | Master, History, Settings, Help pages |
+| `Ctrl+N` / `Ctrl+S` / `Ctrl+Shift+S` | New project / save / save as |
+| `Ctrl+2` to `Ctrl+4` | History, Settings, Help (again to close) |
 | `F1` | Help |
-
----
-
-## 💻 Command Line
-
-For batch jobs and scripts. The command line comes with the Linux app: run `wavmasta` with file names.
-
-```bash
-wavmasta "My Song.wav" --check
-wavmasta "My Song.wav" --tone country --auto
-wavmasta *.wav --tone roots-rock --loudness -14 --glue 40 --out masters
-wavmasta "My Song.wav" --loudness -9 --glue-style three-band
-wavmasta "My Song.wav" --reference "Favourite Release.flac" --format flac
-wavmasta "My Song.wav" --reference "Favourite Release.flac" --match 100
-wavmasta album/*.wav --album --fade-out 3 --out masters
-```
-
-| Option | What it does |
-|---|---|
-| `--check` | Only measure and report problems; save nothing |
-| `--tone` | `neutral`, `country`, `roots-rock`, `pop`, `warm` or `bright` |
-| `--loudness` | Target in LUFS (default `-14`) |
-| `--ceiling` | True-peak ceiling in dBTP (default `-1`) |
-| `--soft-clip` | `auto` (default: only louder than -14 LUFS), `always` or `off` |
-| `--denoise` | Noise reduction `0`-`100` (default `0`) |
-| `--no-hum-fix` | Don't notch out steady hum and whine |
-| `--tame-highs` | Cut harsh highs, `0`-`6` dB |
-| `--deess` | Tame sharp "s" sounds, `0`-`100` (default `0`) |
-| `--fade-out` | Fade the ending over this many seconds, `0`-`10` |
-| `--no-trim` | Keep silence at the start and end |
-| `--mono-bass` | Keep the bass centred: mono below 120 Hz |
-| `--album` | Master all the songs as one album: matched tone and loudness |
-| `--glue` | Glue compression `0`-`100` (default `30`) |
-| `--glue-style` | `smooth` (default), `punchy` or `three-band` |
-| `--width` | Stereo width `0`-`150` (default `100`) |
-| `--reference` | A finished song to match tone, density, width and loudness to |
-| `--match` | How closely to match the reference, `0`-`100` (default `80`) |
-| `--auto` | Use what Check suggests for each song (cleanup, de-ess, trim, fade) |
-| `--format` | `wav` (24-bit), `wav16`, `flac` or `mp3` |
-| `--out` | Folder for the mastered files |
+| `Ctrl+Q` | Quit |
 
 ---
 
@@ -204,9 +189,7 @@ wavmasta album/*.wav --album --fade-out 3 --out masters
 | Problem | Fix |
 |---|---|
 | **"Windows protected your PC"** when installing | That's the itch.io installer, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). |
-| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 14 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/WavMasta/issues) and say which Mac and macOS version you have. |
-| Not sure which Mac download you need | **Apple menu → About This Mac**: Apple M1, M2, M3 or newer is **Apple Silicon**; otherwise it's **Intel**. |
-| The Linux app won't start | Run `wavmasta` in a terminal to see the error, and send it in [an issue](https://github.com/skynrlabs/WavMasta/issues). Very old distributions (before 2022) aren't supported. |
+| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/WavMasta/issues) and say which Mac and macOS version you have. |
 | The master sounds squashed or lifeless | Use **Streaming (-14 LUFS)** instead of Loud or Very loud, lower **Glue** to 20-30%, or try the **Punchy** glue style. |
 | The vocal dips every time the kick or bass hits | Set the glue style to **Three-band**. |
 | Matching a reference barely changes anything | Raise **Match** towards 100%, and check **History**: the Reference rows show what it changed. If the reference is in a different style from your song, try one closer to it. |
@@ -220,7 +203,7 @@ wavmasta album/*.wav --album --fade-out 3 --out masters
 | **Check** reports clipping | The mix itself is clipped and mastering can't undo it. Export the mix a few dB quieter and master that. |
 | Crackles or distortion after uploading | Set **Peak ceiling** to -2.0 on the **Settings** page and master again. |
 | My song sounds quieter than others on Spotify | That's normalisation: Spotify plays everything at about the same loudness. A -14 LUFS master loses nothing. |
-| No sound when pressing Before or After | Check your output device and volume. If it can't play, the status card shows where the preview file was saved. |
+| No sound when pressing Before or After | Check the output picked next to the volume slider, your system volume and that headphones or speakers are connected. Pick **System default** if the device you chose was unplugged. |
 
 Still stuck? [Open an issue](https://github.com/skynrlabs/WavMasta/issues) with your settings and, if you can share it, a short clip of the song.
 
@@ -228,13 +211,13 @@ Still stuck? [Open an issue](https://github.com/skynrlabs/WavMasta/issues) with 
 
 ## 🔐 Privacy
 
-WavMasta runs entirely on your computer. Your audio is never uploaded anywhere. Besides your masters, the only file it writes is a small `settings.json` that remembers your format, peak ceiling, soft clip and whether to open the folder when done, stored in `%APPDATA%\WavMasta` on Windows, `~/Library/Application Support/WavMasta` on macOS or `~/.config/wavmasta` on Linux. Before/After previews go in a private folder inside your system temp folder, removed when WavMasta closes.
+WavMasta runs entirely on your computer. Your audio is never uploaded anywhere. Projects and release packages are written to the locations you choose. A small `settings.json` remembers export defaults, saved sounds and recent projects, plus the window's size and position. It is stored in `%APPDATA%\WavMasta` on Windows, `~/Library/Application Support/WavMasta` on macOS or `~/.config/wavmasta` on Linux. Before/After plays straight from memory; nothing is written to disk until you master.
 
 ---
 
 ## 💜 Support WavMasta
 
-WavMasta is made by one person. If it saves you time, you can buy it for $11.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or on [itch.io](https://skynrlabs.itch.io/wavmasta), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
+WavMasta is made by one person. If it saves you time, you can buy it for $13.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or [itch.io](https://skynrlabs.itch.io/wavmasta), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
 
 ---
 
@@ -262,9 +245,7 @@ Earlier versions released under the MIT License, and the source code once publis
 
 ### Third-party libraries
 
-WavMasta is built on [NumPy](https://numpy.org), [SciPy](https://scipy.org), [Numba](https://numba.pydata.org) and [soundfile](https://github.com/bastibe/python-soundfile) (BSD, with libsndfile under the LGPL), and [tkinterdnd2](https://github.com/Eliav2/tkinterdnd2) (MIT).
-
-The Windows, Mac and Linux apps include every bundled library's license in full as `THIRD_PARTY_LICENSES.txt`, and you can read it in the app under **Help → About → Third-party licenses**.
+WavMasta is built on [Tauri](https://tauri.app) and [Svelte](https://svelte.dev) (MIT/Apache-2.0, MIT), [Symphonia](https://github.com/pdeljanov/Symphonia) (MPL-2.0), [RustFFT and RealFFT](https://github.com/ejmahler/RustFFT) (MIT/Apache-2.0), [cpal](https://github.com/RustAudio/cpal) (Apache-2.0), [hound](https://github.com/ruuda/hound) (Apache-2.0), [flacenc](https://github.com/yotarok/flacenc-rs) (Apache-2.0), [Lofty](https://github.com/Serial-ATA/lofty-rs) (MIT/Apache-2.0) and [Rayon](https://github.com/rayon-rs/rayon) (MIT/Apache-2.0); MP3s are written with [LAME](https://lame.sourceforge.io) (LGPL). The interface uses the [Roboto](https://fonts.google.com/specimen/Roboto) font (Apache-2.0).
 
 ---
 

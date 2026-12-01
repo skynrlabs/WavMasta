@@ -1,4 +1,4 @@
-# <img src="docs/icon-64.png" alt="" width="48" align="center"> WavMasta
+# <img src="docs/icon-128.png" alt="" width="48" align="center"> WavMasta
 
 [![License](https://img.shields.io/badge/license-WavMasta_License-blue?style=flat-square)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2412.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)

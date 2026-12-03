@@ -1,6 +1,8 @@
-# <img src="docs/icon-128.png" alt="" width="48" align="center"> WavMasta
+# <img src="docs/icon-128.png" alt="" width="48" align="center"> Skynr Master
 
-[![License](https://img.shields.io/badge/license-WavMasta_License-blue?style=flat-square)](LICENSE)
+*Formerly **WavMasta**. Same app, new name: your settings, presets and projects carry over.*
+
+[![License](https://img.shields.io/badge/license-Skynr_Master_License-blue?style=flat-square)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2412.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)
 [![itch.io](https://img.shields.io/badge/itch.io-%2412.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/wavmasta)
 [![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.itch.io/wavmasta)
@@ -17,23 +19,23 @@ $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V):
 
 🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/wavmasta) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
 
-![WavMasta screenshot](docs/screenshot.png)
+![Skynr Master screenshot](docs/screenshot.png)
 
 ---
 
-## What Is WavMasta?
+## What Is Skynr Master?
 
-WavMasta is a desktop tool that takes your finished mix and makes it release-ready. It checks the song for problems (steady hiss, mains hum, a whine, fizzy top end, sharp "s" sounds, bass spread too wide), cleans them up, gives it a gentle tone shape and glue, and brings it to the right loudness for Spotify, Apple Music and YouTube with peaks kept safely under the ceiling.
+Skynr Master is a desktop tool that takes your finished mix and makes it release-ready. It checks the song for problems (steady hiss, mains hum, a whine, fizzy top end, sharp "s" sounds, bass spread too wide), cleans them up, gives it a gentle tone shape and glue, and brings it to the right loudness for Spotify, Apple Music and YouTube with peaks kept safely under the ceiling.
 
 Press **Before** and **After** on any song to hear the difference at equal loudness, then **Master** to save `<song> - master.wav` next to the original. Your original is never changed.
 
 ---
 
-## 💬 Why WavMasta?
+## 💬 Why Skynr Master?
 
 Getting a mix to sound finished usually means a chain of plugins, a loudness meter and a lot of guessing. Online mastering services work, but they cost money per song and you can't see what they did.
 
-WavMasta does the standard mastering steps in one window, tells you in plain English what it found and what it changed, and lets you hear the result fairly before you save anything.
+Skynr Master does the standard mastering steps in one window, tells you in plain English what it found and what it changed, and lets you hear the result fairly before you save anything.
 
 ---
 
@@ -47,7 +49,7 @@ WavMasta does the standard mastering steps in one window, tells you in plain Eng
 - ✂️ **Trim and fade**: cuts dead air off both ends (without clicks) and fades the ending smoothly; **Check** spots songs that stop suddenly
 - 🔈 **Keep bass centred**: folds the bass below 120 Hz to mono so it holds up on phones and small speakers; **Check** suggests it when the bass is spread wide, and warns when parts of a song cancel out in mono
 - 🎚️ **Tone presets**: Neutral, Country, Roots rock, Pop, Warm, Bright, all gentle (within 2 dB)
-- 🎯 **Match a reference**: pick a released song you love and WavMasta matches its tonal balance, density, stereo width and loudness, as closely as you choose, and History shows exactly what it changed
+- 🎯 **Match a reference**: pick a released song you love and Skynr Master matches its tonal balance, density, stereo width and loudness, as closely as you choose, and History shows exactly what it changed
 - 🧲 **Glue and width**: bus compression to hold the mix together (Smooth, Punchy, or Three-band so a loud kick doesn't duck the vocal), and stereo width that keeps bass and kick centred
 - 📏 **Loudness targets**: Streaming (-14 LUFS), Apple Music (-16), YouTube (-14), Podcast (-16), Loud (-11), Very loud (-9), with a look-ahead true-peak limiter that never clips
 - 🔊 **Soft clip**: on loud masters, the sharpest peaks are rounded off smoothly before the limiter, so the mix doesn't pump and still lands on target (Auto, Always or Off in Settings)
@@ -69,32 +71,32 @@ WavMasta does the standard mastering steps in one window, tells you in plain Eng
 
 ### Windows: Microsoft Store (recommended)
 
-1. Open **[WavMasta on the Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V)** and buy it ($12.99 USD, or the local price where you are).
-2. Open **WavMasta** from the Start menu.
+1. Open **[Skynr Master on the Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V)** and buy it ($12.99 USD, or the local price where you are).
+2. Open **Skynr Master** from the Start menu.
 
-The Store version is signed by Microsoft, so there's no security warning, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → WavMasta → Uninstall**.
+The Store version is signed by Microsoft, so there's no security warning, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → Skynr Master → Uninstall**.
 
 ### Windows: installer from itch.io
 
-1. Download **`WavMasta-Setup-x.y.z.exe`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($12.99 USD).
+1. Download **`Skynr Master_x.y.z_x64-setup.exe`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($12.99 USD).
 2. Run it and click through the installer. No admin rights needed.
-3. Open **WavMasta** from the Start menu (or the desktop shortcut, if you ticked it).
+3. Open **Skynr Master** from the Start menu (or the desktop shortcut, if you ticked it).
 
 > Windows may show **"Windows protected your PC"** because this installer isn't code-signed. Click **More info → Run anyway**, or get the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V).
 
-To update, run the newer installer. To remove, use **Settings → Apps → WavMasta → Uninstall**. Use one version or the other, not both.
+To update, run the newer installer. To remove, use **Settings → Apps → Skynr Master → Uninstall**. Use one version or the other, not both.
 
 ### Mac: app from itch.io
 
 1. Download the Mac disk image (`.dmg`) from [itch.io](https://skynrlabs.itch.io/wavmasta). One download works on both Apple Silicon and Intel Macs.
-2. Open it and drag **WavMasta** into your **Applications** folder.
-3. Open **WavMasta** from Applications.
+2. Open it and drag **Skynr Master** into your **Applications** folder.
+3. Open **Skynr Master** from Applications.
 
-The Mac app is signed and notarized by Apple, so it opens without a security warning. It needs macOS 11 (Big Sur) or newer. To update, replace the old WavMasta in Applications with the new one; your settings are kept.
+The Mac app is signed and notarized by Apple, so it opens without a security warning. It needs macOS 11 (Big Sur) or newer. To update, replace the old Skynr Master in Applications with the new one; your settings are kept.
 
 ### Linux
 
-Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/wavmasta). Install the `.deb` with your software installer or `sudo apt install ./WavMasta_*.deb`; or make the AppImage executable (`chmod +x WavMasta*.AppImage`) and run it.
+Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/wavmasta). Install the `.deb` with your software installer or `sudo apt install ./skynr-master_*.deb`; or make the AppImage executable (`chmod +x Skynr*Master*.AppImage`) and run it.
 
 ---
 
@@ -103,9 +105,9 @@ Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any 
 Everything happens on the **Master** page, top to bottom:
 
 1. **Drop your songs** (or a whole folder) onto the window, or click **Add songs...** (WAV, FLAC, MP3, AIFF or OGG). Use your final mix, ideally peaking around -3 to -6 dB with no limiter on the master bus.
-2. **Click a song**, then **Check this song**. WavMasta lists what it found; **Use suggestions** sets the cleanup for you.
+2. **Click a song**, then **Check this song**. Skynr Master lists what it found; **Use suggestions** sets the cleanup for you.
 3. Pick a **Tone** and **Loudness** (or choose a **Reference** song to match, and how closely with **Match**), how much **Glue** and its style (**Smooth**, **Punchy** or **Three-band**), and a **Fade-out** if the song stops suddenly. **Apply to all songs** copies the sound to the rest; tick **Album mode** to also match their tone and loudness as a set.
-4. Press **After** to hear the master and **Before** to hear the original, both from the loudest part of the song at the same loudness. The song you're hearing says *▶ playing after* in the list, and the button turns into **Stop** while it plays. Change a setting while it plays and WavMasta masters again in the background and carries on from the same spot with the new sound; the waveform card shows *Updating…*, then *Updated*. The waveform draws the master over the original. While a song plays, the songs list stays put so the settings on screen always match what you hear; press **Stop** to pick another song.
+4. Press **After** to hear the master and **Before** to hear the original, both from the loudest part of the song at the same loudness. The song you're hearing says *▶ playing after* in the list, and the button turns into **Stop** while it plays. Change a setting while it plays and Skynr Master masters again in the background and carries on from the same spot with the new sound; the waveform card shows *Updating…*, then *Updated*. The waveform draws the master over the original. While a song plays, the songs list stays put so the settings on screen always match what you hear; press **Stop** to pick another song.
 5. Click **Master** (it says how many songs). Each row shows when its file is saved, and says **changed · master again** if you change a setting afterwards.
 
 ### Playback and projects
@@ -211,19 +213,19 @@ Still stuck? [Open an issue](https://github.com/skynrlabs/WavMasta/issues) with 
 
 ## 🔐 Privacy
 
-WavMasta runs entirely on your computer. Your audio is never uploaded anywhere. Projects and release packages are written to the locations you choose. A small `settings.json` remembers export defaults, saved sounds and recent projects, plus the window's size and position. It is stored in `%APPDATA%\WavMasta` on Windows, `~/Library/Application Support/WavMasta` on macOS or `~/.config/wavmasta` on Linux. Before/After plays straight from memory; nothing is written to disk until you master.
+Skynr Master runs entirely on your computer. Your audio is never uploaded anywhere. Projects and release packages are written to the locations you choose. A small `settings.json` remembers export defaults, saved sounds and recent projects, plus the window's size and position. It is stored in `%APPDATA%\Skynr Master` on Windows, `~/Library/Application Support/Skynr Master` on macOS or `~/.config/skynr-master` on Linux. Before/After plays straight from memory; nothing is written to disk until you master.
 
 ---
 
-## 💜 Support WavMasta
+## 💜 Support Skynr Master
 
-WavMasta is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or [itch.io](https://skynrlabs.itch.io/wavmasta), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
+Skynr Master is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or [itch.io](https://skynrlabs.itch.io/wavmasta), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
 
 ---
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/WavMasta/issues/new/choose). This repo is where WavMasta is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/WavMasta/issues/new/choose). This repo is where Skynr Master is released and supported; the source code itself is private.
 
 ## 🔒 Security
 
@@ -235,17 +237,17 @@ Questions about using it? Email [support@skynrlabs.com](mailto:support@skynrlabs
 
 ## 📄 License
 
-WavMasta is proprietary software under the [WavMasta License](LICENSE). Copyright © 2026 Skynr Labs.
+Skynr Master is proprietary software under the [Skynr Master License](LICENSE). Copyright © 2026 Skynr Labs.
 
-- **You can** install and use WavMasta on computers you own or control, whatever you paid for it.
-- **Your music is yours.** Masters you make with WavMasta are yours to use however you like, commercial releases included.
-- **You can't** share, sell or reverse-engineer WavMasta without written permission (except as the third-party libraries' own licenses allow). Point people to [itch.io](https://skynrlabs.itch.io/wavmasta) or the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) instead.
+- **You can** install and use Skynr Master on computers you own or control, whatever you paid for it.
+- **Your music is yours.** Masters you make with Skynr Master are yours to use however you like, commercial releases included.
+- **You can't** share, sell or reverse-engineer Skynr Master without written permission (except as the third-party libraries' own licenses allow). Point people to [itch.io](https://skynrlabs.itch.io/wavmasta) or the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) instead.
 
 Earlier versions released under the MIT License, and the source code once published under the earlier source-available WavMasta License, stay under those licenses. See [LICENSE](LICENSE) for the full terms.
 
 ### Third-party libraries
 
-WavMasta is built on [Tauri](https://tauri.app) and [Svelte](https://svelte.dev) (MIT/Apache-2.0, MIT), [Symphonia](https://github.com/pdeljanov/Symphonia) (MPL-2.0), [RustFFT and RealFFT](https://github.com/ejmahler/RustFFT) (MIT/Apache-2.0), [cpal](https://github.com/RustAudio/cpal) (Apache-2.0), [hound](https://github.com/ruuda/hound) (Apache-2.0), [flacenc](https://github.com/yotarok/flacenc-rs) (Apache-2.0), [Lofty](https://github.com/Serial-ATA/lofty-rs) (MIT/Apache-2.0) and [Rayon](https://github.com/rayon-rs/rayon) (MIT/Apache-2.0); MP3s are written with [LAME](https://lame.sourceforge.io) (LGPL). The interface uses the [Roboto](https://fonts.google.com/specimen/Roboto) font (Apache-2.0).
+Skynr Master is built on [Tauri](https://tauri.app) and [Svelte](https://svelte.dev) (MIT/Apache-2.0, MIT), [Symphonia](https://github.com/pdeljanov/Symphonia) (MPL-2.0), [RustFFT and RealFFT](https://github.com/ejmahler/RustFFT) (MIT/Apache-2.0), [cpal](https://github.com/RustAudio/cpal) (Apache-2.0), [hound](https://github.com/ruuda/hound) (Apache-2.0), [flacenc](https://github.com/yotarok/flacenc-rs) (Apache-2.0), [Lofty](https://github.com/Serial-ATA/lofty-rs) (MIT/Apache-2.0) and [Rayon](https://github.com/rayon-rs/rayon) (MIT/Apache-2.0); MP3s are written with [LAME](https://lame.sourceforge.io) (LGPL). The interface uses the [Roboto](https://fonts.google.com/specimen/Roboto) font (Apache-2.0).
 
 ---
 

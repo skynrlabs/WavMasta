@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Question or help using WavMasta
-    url: mailto:support@skynrlabs.com?subject=WavMasta%20help
+  - name: Question or help using Skynr Master
+    url: mailto:support@skynrlabs.com?subject=Skynr%20Master%20help
     about: Email support@skynrlabs.com. Issues are for bugs, sound problems and feature requests.
   - name: Report a security vulnerability
     url: https://github.com/skynrlabs/WavMasta/security/advisories/new

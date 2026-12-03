@@ -40,9 +40,9 @@ Out of scope:
 
 ## Security Design
 
-- **Local only.** WavMasta runs entirely on your computer. Audio is never uploaded.
+- **Local only.** Skynr Master runs entirely on your computer. Audio is never uploaded.
 - **No accounts, no network calls.** The app does not contact any server.
-- **Local storage.** Settings are stored in `settings.json` in your user app-data folder (`%APPDATA%\WavMasta` on Windows); previews are written to your system temp folder.
+- **Local storage.** Settings are stored in `settings.json` in your user app-data folder (`%APPDATA%\Skynr Master` on Windows); previews are written to your system temp folder.
 
 ---
 

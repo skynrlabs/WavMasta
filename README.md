@@ -62,7 +62,7 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 - 💿 **Album mode**: listens to the whole set, matches the songs' tone to the album's average and masters them all to the same loudness, so the record plays as one
 - 📋 **A report for every master**: History shows each song's clipping, true peak, loudness, punch, loudness range, stereo correlation (mono-safe or not), what cleanup removed (hiss, hum and whine, harsh highs, sharp "s" sounds), what was trimmed and how it ends
 - ✅ **Always know where you stand**: each song shows when it's saved, and says *changed · master again* if you tweak it afterwards
-- 🗂️ **Projects**: save the whole session (songs, sounds, loop markers) as a `.wavmasta` project and pick it up later
+- 🗂️ **Projects**: save the whole session (songs, sounds, loop markers) as a `.skynrmaster` project and pick it up later (older `.wavmasta` projects still open)
 - 🧭 **Everything on one page**: History, Settings and Help open as panels beside it, with keyboard shortcuts
 
 ---
@@ -118,7 +118,7 @@ Click the waveform to seek, or drag **A** and **B** to set the range for **Loop 
 Switch **Before** and **After** during playback to compare the same position with a short crossfade.
 **Gain match**, **Mono** and **Volume** affect monitoring. Pick the output next to the volume slider.
 
-Use **Project** to create, open or save a `.wavmasta` session. Projects store per-song sound settings, references,
+Use **Project** to create, open or save a `.skynrmaster` session (older `.wavmasta` projects still open). Projects store per-song sound settings, references,
 album mode, loop markers, monitoring controls and export preferences. Audio stays in separate files. Move the
 project with its audio to preserve relative links, or choose **Project → Relink Missing Audio** to point to
 moved sources and references. **Open Recent** lists recently used projects. **Ctrl+O** continues to add audio.

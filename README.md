@@ -98,6 +98,15 @@ The Mac app is signed and notarized by Apple, so it opens without a security war
 
 Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/wavmasta). Install the `.deb` with your software installer or `sudo apt install ./skynr-master_*.deb`; or make the AppImage executable (`chmod +x Skynr*Master*.AppImage`) and run it.
 
+### Upgrading from WavMasta
+
+WavMasta is now called Skynr Master. Your settings, saved sounds, history and recent projects move over the first time you open Skynr Master, and your `.wavmasta` projects still open.
+
+- **Microsoft Store:** nothing to do. WavMasta updates itself to Skynr Master.
+- **Windows (itch.io):** install Skynr Master as above and open it once, then remove the old app with **Settings → Apps → WavMasta → Uninstall**. The two install side by side, so the old one stays until you remove it.
+- **Mac:** drag Skynr Master into **Applications**, open it once, then drag the old **WavMasta** to the Bin.
+- **Linux:** install the new package, open Skynr Master once, then remove WavMasta with your software manager (or delete the old AppImage).
+
 ---
 
 ## ⚙️ How It Works

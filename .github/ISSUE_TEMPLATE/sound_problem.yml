@@ -37,7 +37,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: WavMasta version
+      label: Skynr Master (WavMasta) version
       placeholder: "1.5.0"
     validations:
       required: true

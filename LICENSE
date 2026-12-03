@@ -1,11 +1,11 @@
-WavMasta License
+Skynr Master License
 
 Copyright (c) 2026 Skynr Labs. All rights reserved.
 
-WavMasta is proprietary software owned by Skynr Labs. This license covers the
-WavMasta app, for every version released after 5 November 2026, on every
-platform. By installing or using WavMasta you agree to it. If you don't agree,
-don't install or use WavMasta.
+Skynr Master (formerly called WavMasta) is proprietary software owned by Skynr Labs. This license covers the
+Skynr Master app, for every version released after 5 November 2026, on every
+platform. By installing or using Skynr Master you agree to it. If you don't agree,
+don't install or use Skynr Master.
 
 WavMasta 1.4.2 and earlier were released under the MIT License (their Windows
 app builds were distributed under the GPL v3, because they included a GPL
@@ -20,15 +20,15 @@ that.
 1. WHAT YOU MAY DO
 
    a. Use the app. Skynr Labs gives you a personal, non-exclusive,
-      non-transferable license to install and use WavMasta on computers you own
+      non-transferable license to install and use Skynr Master on computers you own
       or control, for personal or commercial work. This applies however you
-      got WavMasta from Skynr Labs (itch.io, the Microsoft Store or anywhere else
+      got Skynr Master from Skynr Labs (itch.io, the Microsoft Store or anywhere else
       Skynr Labs offers it) and whatever you paid for it, including nothing.
 
-   b. Keep what you make. Masters and anything else you create with WavMasta
+   b. Keep what you make. Masters and anything else you create with Skynr Master
       belong to you. You may use them however you like, including in
       commercial releases. You are responsible for having the rights to the audio you
-      put into WavMasta.
+      put into Skynr Master.
 
 
 2. WHAT YOU MAY NOT DO
@@ -37,35 +37,35 @@ that.
    allows it, you may not:
 
    a. copy, share, publish, sell, rent, lend, sublicense or otherwise
-      distribute WavMasta, changed or unchanged. Point people to where Skynr Labs
+      distribute Skynr Master, changed or unchanged. Point people to where Skynr Labs
       offers it instead;
 
-   b. modify, decompile, disassemble or reverse-engineer WavMasta, except as
+   b. modify, decompile, disassemble or reverse-engineer Skynr Master, except as
       section 3 allows;
 
    c. remove or change any copyright or license notice; or
 
-   d. use the names "WavMasta" or "Skynr Labs", or the WavMasta logo, to promote
+   d. use the names "Skynr Master", "Skynr Master" or "Skynr Labs", or their logos, to promote
       anything that isn't made by Skynr Labs.
 
 
 3. OTHER PEOPLE'S SOFTWARE
 
-   WavMasta includes open-source libraries made by others. Each one stays under
+   Skynr Master includes open-source libraries made by others. Each one stays under
    its own license, listed in THIRD_PARTY_LICENSES.txt and in the app under
    Help > About > Open-source licenses. Nothing in this license limits the
    rights those licenses give you. In particular, where a library's license
    (such as the GNU LGPL) lets you change or replace that library, you may do
-   so, and reverse-engineer WavMasta only as far as is needed to do that and to
+   so, and reverse-engineer Skynr Master only as far as is needed to do that and to
    debug the result.
 
 
 4. CONTRIBUTIONS
 
-   If you send Skynr Labs a suggestion, a fix or anything else for WavMasta, you
+   If you send Skynr Labs a suggestion, a fix or anything else for Skynr Master, you
    confirm that you have the right to send it, and you give Skynr Labs a
    permanent, worldwide, royalty-free and irrevocable license to use, copy,
-   change, distribute and sublicense it, under any terms, as part of WavMasta
+   change, distribute and sublicense it, under any terms, as part of Skynr Master
    or otherwise.
 
 
@@ -77,7 +77,7 @@ that.
 
 6. NO WARRANTY
 
-   WAVMASTA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   SKYNR MASTER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 
@@ -86,14 +86,14 @@ that.
 
    IN NO EVENT SHALL SKYNR LABS OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM,
    DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH WAVMASTA OR THE USE
-   OF OR OTHER DEALINGS IN WAVMASTA, TO THE FULLEST EXTENT THE LAW ALLOWS.
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH SKYNR MASTER OR THE USE
+   OF OR OTHER DEALINGS IN SKYNR MASTER, TO THE FULLEST EXTENT THE LAW ALLOWS.
 
 
 8. ENDING THIS LICENSE
 
    If you break this license, your rights under it end automatically and you
-   must uninstall WavMasta. Sections 1b, 3, 6, 7 and 9 still apply after that.
+   must uninstall Skynr Master. Sections 1b, 3, 6, 7 and 9 still apply after that.
 
 
 9. GOVERNING LAW

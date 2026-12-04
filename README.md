@@ -202,7 +202,7 @@ Click the save destination in the bottom bar to choose a folder for **Master**. 
 | Problem | Fix |
 |---|---|
 | **"Windows protected your PC"** when installing | That's the installer from skynrlabs.com, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). |
-| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/WavMasta/issues) and say which Mac and macOS version you have. |
+| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/SkynrMaster/issues) and say which Mac and macOS version you have. |
 | The master sounds squashed or lifeless | Use **Streaming (-14 LUFS)** instead of Loud or Very loud, lower **Glue** to 20-30%, or try the **Punchy** glue style. |
 | The vocal dips every time the kick or bass hits | Set the glue style to **Three-band**. |
 | Matching a reference barely changes anything | Raise **Match** towards 100%, and check **History**: the Reference rows show what it changed. If the reference is in a different style from your song, try one closer to it. |
@@ -218,7 +218,7 @@ Click the save destination in the bottom bar to choose a folder for **Master**. 
 | My song sounds quieter than others on Spotify | That's normalisation: Spotify plays everything at about the same loudness. A -14 LUFS master loses nothing. |
 | No sound when pressing Before or After | Check the output picked next to the volume slider, your system volume and that headphones or speakers are connected. Pick **System default** if the device you chose was unplugged. |
 
-Still stuck? [Open an issue](https://github.com/skynrlabs/WavMasta/issues) with your settings and, if you can share it, a short clip of the song.
+Still stuck? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues) with your settings and, if you can share it, a short clip of the song.
 
 ---
 
@@ -236,7 +236,7 @@ Skynr Master is made by one person. If it saves you time, you can buy it for $12
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/WavMasta/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=master&kind=bug) on skynrlabs.com. This repo is where Skynr Master is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=master&kind=bug) on skynrlabs.com. This repo is where Skynr Master is released and supported; the source code itself is private.
 
 ## 🔒 Security
 

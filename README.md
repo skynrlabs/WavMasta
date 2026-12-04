@@ -15,7 +15,7 @@
   <a href="https://apps.microsoft.com/detail/9NBM4FQGLK8V"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it from [skynrlabs.com](https://skynrlabs.com/master/) for the same $12.99 (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $19.99.
+$12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it from [skynrlabs.com](https://skynrlabs.com/master/) for the same $12.99 (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $17.99.
 
 🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/master/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
 
@@ -230,7 +230,7 @@ Skynr Master runs entirely on your computer. Your audio is never uploaded anywhe
 
 ## 💜 Support Skynr Master
 
-Skynr Master is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or at [skynrlabs.com](https://skynrlabs.com/master/) (both apps together are $19.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
+Skynr Master is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or at [skynrlabs.com](https://skynrlabs.com/master/) (both apps together are $17.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
 
 ---
 

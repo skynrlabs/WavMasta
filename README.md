@@ -127,11 +127,11 @@ On wider windows, Songs and mastering settings sit side by side. Narrower window
 
 Click the waveform to seek, or drag **A** and **B** to set the range for **Loop A–B** (the playhead stays inside the loop).
 Switch **Before** and **After** during playback to compare the same position with a short crossfade.
-**Gain match**, **Mono** and **Volume** affect monitoring. Pick the output next to the volume slider.
+**Match loudness**, **Mono** and **Volume** affect monitoring. Pick the output next to the volume slider.
 
 Use **Project** to create, open or save a `.skynrmaster` session (older `.wavmasta` projects still open). Projects store per-song sound settings, references,
 album mode, loop markers, monitoring controls and export preferences. Audio stays in separate files. Move the
-project with its audio to preserve relative links, or choose **Project → Relink Missing Audio** to point to
+project with its audio to preserve relative links, or choose **Project → Relink missing audio** to point to
 moved sources and references. **Open Recent** lists recently used projects. **Ctrl+O** continues to add audio.
 
 ### Prepare a release

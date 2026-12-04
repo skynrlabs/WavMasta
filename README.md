@@ -4,8 +4,8 @@
 
 [![License](https://img.shields.io/badge/license-Skynr_Master_License-blue?style=flat-square)](LICENSE)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-%2412.99-0078D6?style=flat-square&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9NBM4FQGLK8V)
-[![itch.io](https://img.shields.io/badge/itch.io-%2412.99-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://skynrlabs.itch.io/wavmasta)
-[![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.itch.io/wavmasta)
+[![skynrlabs.com](https://img.shields.io/badge/skynrlabs.com-%2412.99-8B5CF6?style=flat-square)](https://skynrlabs.com/master/)
+[![Free demo](https://img.shields.io/badge/free_demo-Windows_%7C_Mac_%7C_Linux-2EA44F?style=flat-square)](https://skynrlabs.com/master/)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D6?style=flat-square)
 
 > Clean up and master your songs, ready for release.  
@@ -15,11 +15,13 @@
   <a href="https://apps.microsoft.com/detail/9NBM4FQGLK8V"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 </p>
 
-$12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it on [itch.io](https://skynrlabs.itch.io/wavmasta) for the same $12.99 (Windows, Mac and Linux).
+$12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it from [skynrlabs.com](https://skynrlabs.com/master/) for the same $12.99 (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $19.99.
 
-🎧 **Try it free first.** The free demo is on [itch.io](https://skynrlabs.itch.io/wavmasta) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
+🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/master/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). Check, every cleanup and mastering setting and Before/After work in full. Saved masters have a soft chime in them, it masters up to 3 songs at a time, and reference matching and album mode are in the full version.
 
 ![Skynr Master screenshot](docs/screenshot.png)
+
+**More:** [skynrlabs.com/master](https://skynrlabs.com/master/) &nbsp;·&nbsp; [Blog](https://skynrlabs.com/blog/) &nbsp;·&nbsp; [Support and FAQ](https://skynrlabs.com/support/) &nbsp;·&nbsp; [Contact](https://skynrlabs.com/contact/?app=master)
 
 ---
 
@@ -67,6 +69,15 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 
 ---
 
+## 📸 Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/shot-reference.png" alt="Match a reference song"><br><sub>Match a reference song</sub></td><td width="50%"><img src="docs/shot-loop.png" alt="Loop A–B and fair Before/After"><br><sub>Loop A–B and fair Before/After</sub></td></tr>
+<tr><td width="50%"><img src="docs/shot-release.png" alt="Prepare Release for your distributor"><br><sub>Prepare Release for your distributor</sub></td><td width="50%"><img src="docs/shot-history.png" alt="A report for every master"><br><sub>A report for every master</sub></td></tr>
+</table>
+
+---
+
 ## 📥 Install
 
 ### Windows: Microsoft Store (recommended)
@@ -76,9 +87,9 @@ Skynr Master does the standard mastering steps in one window, tells you in plain
 
 The Store version is signed by Microsoft, so there's no security warning, and it **updates itself** automatically. Every update is free. To remove it, use **Settings → Apps → Skynr Master → Uninstall**.
 
-### Windows: installer from itch.io
+### Windows: installer from skynrlabs.com
 
-1. Download **`Skynr Master_x.y.z_x64-setup.exe`** from [itch.io](https://skynrlabs.itch.io/wavmasta) ($12.99 USD).
+1. Download **`Skynr Master_x.y.z_x64-setup.exe`** from [skynrlabs.com](https://skynrlabs.com/master/) ($12.99 USD; payment and downloads are handled by itch.io).
 2. Run it and click through the installer. No admin rights needed.
 3. Open **Skynr Master** from the Start menu (or the desktop shortcut, if you ticked it).
 
@@ -86,9 +97,9 @@ The Store version is signed by Microsoft, so there's no security warning, and it
 
 To update, run the newer installer. To remove, use **Settings → Apps → Skynr Master → Uninstall**. Use one version or the other, not both.
 
-### Mac: app from itch.io
+### Mac: app from skynrlabs.com
 
-1. Download the Mac disk image (`.dmg`) from [itch.io](https://skynrlabs.itch.io/wavmasta). One download works on both Apple Silicon and Intel Macs.
+1. Download the Mac disk image (`.dmg`) from [skynrlabs.com](https://skynrlabs.com/master/). One download works on both Apple Silicon and Intel Macs.
 2. Open it and drag **Skynr Master** into your **Applications** folder.
 3. Open **Skynr Master** from Applications.
 
@@ -96,7 +107,7 @@ The Mac app is signed and notarized by Apple, so it opens without a security war
 
 ### Linux
 
-Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [itch.io](https://skynrlabs.itch.io/wavmasta). Install the `.deb` with your software installer or `sudo apt install ./skynr-master_*.deb`; or make the AppImage executable (`chmod +x Skynr*Master*.AppImage`) and run it.
+Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [skynrlabs.com](https://skynrlabs.com/master/). Install the `.deb` with your software installer or `sudo apt install ./skynr-master_*.deb`; or make the AppImage executable (`chmod +x Skynr*Master*.AppImage`) and run it.
 
 ---
 
@@ -190,8 +201,8 @@ Click the save destination in the bottom bar to choose a folder for **Master**. 
 
 | Problem | Fix |
 |---|---|
-| **"Windows protected your PC"** when installing | That's the itch.io installer, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). |
-| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/WavMasta/issues) and say which Mac and macOS version you have. |
+| **"Windows protected your PC"** when installing | That's the installer from skynrlabs.com, which isn't code-signed. Click **More info → Run anyway**, or install the signed version from the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V). |
+| The Mac app won't open | Make sure you dragged it into **Applications** first and are on macOS 11 or newer. If it still won't start, [open an issue](https://github.com/skynrlabs/SkynrMaster/issues) and say which Mac and macOS version you have. |
 | The master sounds squashed or lifeless | Use **Streaming (-14 LUFS)** instead of Loud or Very loud, lower **Glue** to 20-30%, or try the **Punchy** glue style. |
 | The vocal dips every time the kick or bass hits | Set the glue style to **Three-band**. |
 | Matching a reference barely changes anything | Raise **Match** towards 100%, and check **History**: the Reference rows show what it changed. If the reference is in a different style from your song, try one closer to it. |
@@ -207,7 +218,7 @@ Click the save destination in the bottom bar to choose a folder for **Master**. 
 | My song sounds quieter than others on Spotify | That's normalisation: Spotify plays everything at about the same loudness. A -14 LUFS master loses nothing. |
 | No sound when pressing Before or After | Check the output picked next to the volume slider, your system volume and that headphones or speakers are connected. Pick **System default** if the device you chose was unplugged. |
 
-Still stuck? [Open an issue](https://github.com/skynrlabs/WavMasta/issues) with your settings and, if you can share it, a short clip of the song.
+Still stuck? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues) with your settings and, if you can share it, a short clip of the song.
 
 ---
 
@@ -219,13 +230,13 @@ Skynr Master runs entirely on your computer. Your audio is never uploaded anywhe
 
 ## 💜 Support Skynr Master
 
-Skynr Master is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or [itch.io](https://skynrlabs.itch.io/wavmasta), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
+Skynr Master is made by one person. If it saves you time, you can buy it for $12.99 on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) or at [skynrlabs.com](https://skynrlabs.com/master/) (both apps together are $19.99 with the [bundle](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master)), or sponsor Skynr Labs on [GitHub Sponsors](https://github.com/sponsors/skynrlabs). It keeps new features coming. A rating or review on the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V), starring the repo, and sharing it with other musicians all help too.
 
 ---
 
 ## 🐞 Bugs and ideas
 
-Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/WavMasta/issues/new/choose). This repo is where Skynr Master is released and supported; the source code itself is private.
+Found a bug, a sound problem, or have an idea? [Open an issue](https://github.com/skynrlabs/SkynrMaster/issues/new/choose), or use the [contact form](https://skynrlabs.com/contact/?app=master&kind=bug) on skynrlabs.com. This repo is where Skynr Master is released and supported; the source code itself is private.
 
 ## 🔒 Security
 
@@ -233,7 +244,7 @@ See [SECURITY.md](SECURITY.md) to report a vulnerability privately.
 
 ## 💬 Help
 
-Questions about using it? Email [support@skynrlabs.com](mailto:support@skynrlabs.com).
+Questions about using it? See [Support and FAQ](https://skynrlabs.com/support/), send a message with the [contact form](https://skynrlabs.com/contact/?app=master), or email [support@skynrlabs.com](mailto:support@skynrlabs.com).
 
 ## 📄 License
 
@@ -241,7 +252,7 @@ Skynr Master is proprietary software under the [Skynr Master License](LICENSE). 
 
 - **You can** install and use Skynr Master on computers you own or control, whatever you paid for it.
 - **Your music is yours.** Masters you make with Skynr Master are yours to use however you like, commercial releases included.
-- **You can't** share, sell or reverse-engineer Skynr Master without written permission (except as the third-party libraries' own licenses allow). Point people to [itch.io](https://skynrlabs.itch.io/wavmasta) or the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) instead.
+- **You can't** share, sell or reverse-engineer Skynr Master without written permission (except as the third-party libraries' own licenses allow). Point people to [skynrlabs.com](https://skynrlabs.com/master/) or the [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) instead.
 
 Earlier versions released under the MIT License, and the source code once published under the earlier source-available WavMasta License, stay under those licenses. See [LICENSE](LICENSE) for the full terms.
 
@@ -251,4 +262,4 @@ Skynr Master is built on [Tauri](https://tauri.app) and [Svelte](https://svelte.
 
 ---
 
-Made by [Skynr Labs](https://github.com/skynrlabs) &nbsp;·&nbsp; [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) &nbsp;·&nbsp; [itch.io](https://skynrlabs.itch.io/wavmasta) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/skynrlabs)
+Made by [Skynr Labs](https://skynrlabs.com) &nbsp;·&nbsp; [skynrlabs.com](https://skynrlabs.com/master/) &nbsp;·&nbsp; [Microsoft Store](https://apps.microsoft.com/detail/9NBM4FQGLK8V) &nbsp;·&nbsp; [GitHub Sponsors](https://github.com/sponsors/skynrlabs)
